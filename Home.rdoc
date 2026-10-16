@@ -1,4 +1,6 @@
 Welcome to the Linux wiki!
+
+
 1. ESSENTIAL LINUX COMMANDS
 ---------------------------
 sudo       Run a command with elevated privileges.
